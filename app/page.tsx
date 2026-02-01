@@ -46,7 +46,7 @@ export default function Dashboard() {
 
   return (
     <div>
-      <h1 className="text-3xl font-bold mb-6">Chess RAG Dashboard</h1>
+      <h1 className="text-3xl font-bold mb-6">Volta Chess</h1>
 
       <div className="flex gap-4 mb-8">
         <button

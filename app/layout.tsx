@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Chess RAG",
-  description: "Benchmark & replay: Sunfish vs Retrieval Engine",
+  title: "Volta Chess",
+  description: "Search & retrieval chess engine — benchmarks and replay",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -11,7 +11,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className="bg-gray-950 text-gray-100 min-h-screen">
         <nav className="border-b border-gray-800 px-6 py-3 flex gap-6 items-center">
-          <a href="/" className="font-bold text-lg">Chess RAG</a>
+          <a href="/" className="font-bold text-lg">Volta Chess</a>
           <a href="/benchmarks" className="text-gray-400 hover:text-white">Benchmarks</a>
           <a href="/games" className="text-gray-400 hover:text-white">Games</a>
         </nav>
